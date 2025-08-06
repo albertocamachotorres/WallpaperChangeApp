@@ -5,8 +5,34 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:WallpaperChangeApp"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
-    <Grid>
+        Title="WallpaperChange App" Height="450" Width="800">
+    <Grid Background="#FF0E0E0E">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
 
+        <Border Grid.Column="0" Background="#FF171717" Margin="3" CornerRadius="10" >
+            <StackPanel>
+                
+                <TextBlock Text="Menu" 
+                           Margin="10" 
+                           Foreground="White" 
+                           FontFamily="Franklin Gothic Medium" FontSize="10"/>
+
+                <Button Style="{StaticResource RoundedMenu_Button}" 
+                        Content="Wallpapers" 
+                        Tag ="&#xE771;"/>
+
+                <Button Style="{StaticResource RoundedMenu_Button}" 
+                        Content="Theme Configuration" 
+                        Tag ="&#xE793;"/>
+
+                <Button Style="{StaticResource RoundedMenu_Button}" 
+                        Content="Settings" 
+                        Tag ="&#xE713;"/>
+
+            </StackPanel>
+        </Border>
     </Grid>
 </Window>

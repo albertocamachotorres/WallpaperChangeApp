@@ -4,6 +4,40 @@
              xmlns:local="clr-namespace:WallpaperChangeApp"
              StartupUri="MainWindow.xaml">
     <Application.Resources>
-         
+        
+        <!-- Style for the main window -->
+        <Style x:Key="RoundedMenu_Button" TargetType="Button">
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="Background" Value="#FF171717"/>
+            <Setter Property="Padding" Value="5"/>
+            <Setter Property="Margin" Value="2"/>
+            <Setter Property="FontFamily" Value="Segoe UI"/>
+            <Setter Property="FontSize" Value="10"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" CornerRadius="5">
+                            <StackPanel Orientation="Horizontal" Margin="10">
+
+                                <TextBlock 
+                                           FontFamily="Segoe MDL2 Assets" 
+                                           FontSize="20" 
+                                           Text="{Binding RelativeSource={RelativeSource TemplatedParent}, Path=Tag}"
+                                           VerticalAlignment="Center"/>
+
+
+
+                                <ContentPresenter Content="{TemplateBinding Content}" 
+                                                  VerticalAlignment="Center"
+                                                  Margin="30,0,0,0"/>
+                                
+                            </StackPanel>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
     </Application.Resources>
 </Application>
